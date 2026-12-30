@@ -11,8 +11,8 @@ import {
 
 const descriptionLines: ReactElement[] = [
     <>
-        Driven by a boundless <b className="text-orange-400">curiosity</b> and a
-        hunger for <b className="text-orange-400">growth</b>,
+        Driven by a boundless <b className="text-brand">curiosity</b> and a
+        hunger for <b className="text-brand">growth</b>,
     </>,
     <>
         I thrive on the challenge of pushing boundaries and exploring new
@@ -20,12 +20,12 @@ const descriptionLines: ReactElement[] = [
     </>,
     <>
         Committed to leaving a lasting impact through{" "}
-        <b className="text-orange-400">technology</b> and{" "}
-        <strong className="text-orange-400">entrepreneurship</strong>,
+        <b className="text-brand">technology</b> and{" "}
+        <strong className="text-brand">entrepreneurship</strong>,
     </>,
     <>
         I embrace each opportunity as a stepping stone towards my vision of{" "}
-        <b className="text-orange-400">success</b>.
+        <b className="text-brand">success</b>.
     </>,
 ]
 
@@ -57,21 +57,21 @@ export function IndexPage() {
                 <CardContent>
                     <SocialLink
                         icon={
-                            <X className="inline-block align-text-top text-orange-400" />
+                            <X className="inline-block align-text-top text-brand" />
                         }
                         link="https://twitter.com/VPiolin"
                         label="@VPiolin"
                     />
                     <SocialLink
                         icon={
-                            <Github className="inline-block align-text-top text-orange-400" />
+                            <Github className="inline-block align-text-top text-brand" />
                         }
                         link="https://github.com/Vico1993"
                         label="@Vico1993"
                     />
                     <SocialLink
                         icon={
-                            <Linkedin className="inline-block align-text-top text-orange-400" />
+                            <Linkedin className="inline-block align-text-top text-brand" />
                         }
                         link="https://www.linkedin.com/in/victor-piolin-77322091/"
                         label="@VPiolin"
@@ -79,7 +79,7 @@ export function IndexPage() {
                     <SocialLink
                         icon={
                             <Mail
-                                className="inline-block align-text-top text-orange-400"
+                                className="inline-block align-text-top text-brand"
                                 size={16}
                             />
                         }
@@ -90,7 +90,7 @@ export function IndexPage() {
                 <CardFooter>
                     <p className="text-sm text-muted-foreground">
                         © {currentYear}{" "}
-                        <span className="text-orange-400">Victor Piolin</span>
+                        <span className="text-brand">Victor Piolin</span>
                     </p>
                 </CardFooter>
             </Card>

@@ -43,9 +43,7 @@ export default {
                     DEFAULT: "hsl(var(--card))",
                     foreground: "hsl(var(--card-foreground))",
                 },
-                orange: {
-                    400: "hsl(24, 95%, 53%)",
-                },
+                brand: "#2563EB",
             },
             borderRadius: {
                 lg: "var(--radius)",
