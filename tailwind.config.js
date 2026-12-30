@@ -43,7 +43,15 @@ export default {
                     DEFAULT: "hsl(var(--card))",
                     foreground: "hsl(var(--card-foreground))",
                 },
-                brand: "#2563EB",
+                brand: "#60A5FA",
+            },
+            keyframes: {
+                blink: {
+                    "50%": { opacity: "0" },
+                },
+            },
+            animation: {
+                blink: "blink 1s step-end infinite",
             },
             borderRadius: {
                 lg: "var(--radius)",
