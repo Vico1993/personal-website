@@ -11,21 +11,16 @@ import {
 
 const descriptionLines: ReactElement[] = [
     <>
-        Driven by a boundless <b className="text-brand">curiosity</b> and a
-        hunger for <b className="text-brand">growth</b>,
+        I&apos;m a <b className="text-brand">lead developer</b> on an innovation
+        team at Zendesk, based in <b className="text-brand">Montréal</b>.
     </>,
     <>
-        I thrive on the challenge of pushing boundaries and exploring new
-        horizons.
+        I moved here from France with little more than curiosity and a language
+        to learn.
     </>,
     <>
-        Committed to leaving a lasting impact through{" "}
-        <b className="text-brand">technology</b> and{" "}
-        <strong className="text-brand">entrepreneurship</strong>,
-    </>,
-    <>
-        I embrace each opportunity as a stepping stone towards my vision of{" "}
-        <b className="text-brand">success</b>.
+        Outside work, I <b className="text-brand">build things</b>: side
+        projects, e-commerce, and AI tools that run my day.
     </>,
 ]
 
