@@ -19,9 +19,15 @@ const descriptionLines: ReactElement[] = [
     </>,
 ]
 
-function CommandLine({ children }: { children?: ReactNode }) {
+function CommandLine({
+    children,
+    className,
+}: {
+    children?: ReactNode
+    className?: string
+}) {
     return (
-        <p>
+        <p className={className}>
             <span className="text-brand">$</span> {children}
         </p>
     )
@@ -91,7 +97,7 @@ export function IndexPage() {
                             link=""
                             label="victor.piolin@gmail.com"
                         />
-                        <CommandLine>
+                        <CommandLine className="!mt-6">
                             <span
                                 className="inline-block h-5 w-2.5 animate-blink bg-brand align-text-bottom motion-reduce:animate-none"
                                 aria-hidden="true"
