@@ -2,6 +2,9 @@
     "name": "victorpiolin",
     "version": "0.2.0",
     "type": "module",
+    "engines": {
+        "node": "26.x"
+    },
     "scripts": {
         "dev": "vite",
         "build": "vite build",
